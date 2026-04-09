@@ -1,0 +1,11 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Private/local Claude config
+.claude/CLAUDE.local.md
+.claude/settings.local.json
+.claude/memory.md
+
+# Session artifacts
+.claude/handoffs/
